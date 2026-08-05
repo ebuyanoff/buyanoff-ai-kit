@@ -1,4 +1,0 @@
-interface:
-  display_name: "Редактор Евгения"
-  short_description: "Тексты в индивидуальном стиле Евгения"
-  default_prompt: "Use $evgeny-writing to draft and edit this text in Evgeny’s style."
