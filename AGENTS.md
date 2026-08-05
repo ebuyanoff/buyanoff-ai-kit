@@ -16,8 +16,7 @@
 ## Основные материалы
 
 - Навык: `.agents/skills/evgeny-writing/SKILL.md`
-- Профиль голоса: `.agents/skills/evgeny-writing/references/voice-profile.md`
-- Форматы: `.agents/skills/evgeny-writing/references/format-guides.md`
+- Руководство по стилю и форматам: `.agents/skills/evgeny-writing/references/style-guide.md`
 - Редакторская проверка: `.agents/skills/evgeny-writing/references/editorial-checklist.md`
 - План сбора примеров: `content/intake.md`
 - Принятые решения: `content/decisions.md`
