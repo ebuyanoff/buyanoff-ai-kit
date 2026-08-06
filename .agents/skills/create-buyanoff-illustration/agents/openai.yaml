@@ -1,0 +1,4 @@
+interface:
+  display_name: "Фирменные иллюстрации Buyanoff"
+  short_description: "Создаёт фирменные WebP и простые SVG"
+  default_prompt: "Используй $create-buyanoff-illustration, чтобы создать фирменную иллюстрацию по моей теме."
