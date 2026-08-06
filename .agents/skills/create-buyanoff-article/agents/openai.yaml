@@ -1,0 +1,4 @@
+interface:
+  display_name: "Статья Buyanoff"
+  short_description: "Исследует, пишет и редактирует статьи в стиле Евгения"
+  default_prompt: "Используй $create-buyanoff-article, чтобы исследовать тему, согласовать структуру и написать плотную живую статью."
